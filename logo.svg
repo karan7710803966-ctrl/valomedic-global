@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <defs>
+    <linearGradient id="aeroGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF87"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="260" height="260" fill="#0f766e" rx="40"/>
+  <g transform="translate(15, 10)">
+    <path d="M 50 180 L 110 70 L 140 70 L 80 180 Z" fill="url(#aeroGrad)"/>
+    <path d="M 170 180 L 110 70 L 80 70 L 140 180 Z" fill="#FFFFFF" opacity="0.92"/>
+    <path d="M 30 160 L 80 160 L 95 110 L 115 210 L 135 120 L 150 160 L 200 160" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
