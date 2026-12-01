@@ -1,22 +1,48 @@
 {
-  "name": "Valomedic Global Medical Concierge",
-  "short_name": "Valomedic",
-  "description": "Sovereign Healthcare Expeditions, JCI & NABH Accredited Hospitals, and 24/7 Medical Concierge across 8 Global Hubs and 85 Cities.",
+  "id": "./",
+  "name": "ValoMedic Global Medical Concierge",
+  "short_name": "ValoMedic",
+  "description": "ValoMedic Global Medical Concierge coordinates JCI & NABH accredited cross-border surgical expeditions across 8 global hubs, 85 medical cities, and 54 surgical departments.",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#0f2927",
-  "theme_color": "#0f766e",
   "orientation": "portrait-primary",
+  "background_color": "#f2fbf7",
+  "theme_color": "#0f766e",
+  "categories": [
+    "medical",
+    "health"
+  ],
   "icons": [
     {
-      "src": "https://lh3.googleusercontent.com/d/146kq9ED5Ku6zc73HHflnovaK832PR0wb",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "https://lh3.googleusercontent.com/d/146kq9ED5Ku6zc73HHflnovaK832PR0wb",
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
